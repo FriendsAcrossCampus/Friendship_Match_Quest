@@ -1,9 +1,9 @@
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 
-/** GitHub Pages project site: https://tasmiahjh-hash.github.io/friendship-match-quest-game/ */
-const DEFAULT_BASE = '/friendship-match-quest-game/';
-const DEFAULT_SITE = 'https://tasmiahjh-hash.github.io';
+/** GitHub Pages project site: https://friendsacrosscampus.github.io/Friendship_Match_Quest/ */
+const DEFAULT_BASE = '/Friendship_Match_Quest/';
+const DEFAULT_SITE = 'https://friendsacrosscampus.github.io';
 
 const withSlashes = (p: string) => `/${p.replace(/^\/+|\/+$/g, '')}/`.replace('//', '/');
 
